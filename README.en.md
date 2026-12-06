@@ -4,7 +4,7 @@
 </p>
 
 <div align="center">
-  <img src="assets/welcome.svg" alt="WELCOME! to my little corner of the internet" width="100%" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/welcome.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/welcome-light.svg" /><img src="assets/welcome.svg" alt="WELCOME! to my little corner of the internet" width="520" /></picture>
   <h2>Hey, I'm Gabi! ♡</h2>
 
 <table align="center">
@@ -26,7 +26,7 @@ class KarenGabriella:
 
 ## ★ about_me.py
 
-<img align="right" src="assets/cat.gif" width="220" hspace="28" alt="Black cat typing on a laptop" />
+<img align="right" src="assets/cat.gif" width="212" alt="Black cat typing on a laptop" />
 
 I'm a software engineer focused on backend engineering, system architecture and applied artificial intelligence.
 
@@ -37,9 +37,9 @@ I see software development as an opportunity to work on issues I genuinely care 
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="assets/conscious-ai.svg" width="48" alt="" /><br/><b>Conscious AI</b><br/><sub>Responsible artificial intelligence</sub></td>
-<td width="33%" align="center"><img src="assets/social-impact.svg" width="48" alt="" /><br/><b>Social Impact</b><br/><sub>Technology for people</sub></td>
-<td width="33%" align="center"><img src="assets/sustainable-tech.svg" width="48" alt="" /><br/><b>Sustainable Tech</b><br/><sub>Environmentally conscious innovation</sub></td>
+<td width="33%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/conscious-ai.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/conscious-ai-light.svg" /><img src="assets/conscious-ai.svg" width="48" alt="" /></picture><br/><b>Conscious AI</b><br/><sub>Responsible artificial intelligence</sub></td>
+<td width="33%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-impact.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/social-impact-light.svg" /><img src="assets/social-impact.svg" width="48" alt="" /></picture><br/><b>Social Impact</b><br/><sub>Technology for people</sub></td>
+<td width="33%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sustainable-tech.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sustainable-tech-light.svg" /><img src="assets/sustainable-tech.svg" width="48" alt="" /></picture><br/><b>Sustainable Tech</b><br/><sub>Environmentally conscious innovation</sub></td>
 </tr>
 </table>
 
@@ -47,7 +47,7 @@ I see software development as an opportunity to work on issues I genuinely care 
 
 A little glimpse into my world beyond programming.
 
-<img align="right" src="assets/meu-universo.png" width="250" alt="Polaroid-style photo collage: volunteers in front of a Red Cross tent, a hand holding a seedling in a planted field, volunteers carrying donation boxes, me inside a Brazilian Air Force cargo plane and standing in front of it, and a monitor showing a sphinx statue in a museum above two books." />
+<img align="right" src="assets/meu-universo.png" width="250" alt="Polaroid-style photo collage: volunteers in front of a Red Cross tent, a hand holding a seedling in a planted field, volunteers carrying donation boxes, me inside a Brazilian Air Force cargo plane, and a monitor showing a sphinx statue in a museum above two books." />
 
 ### ♡ People & Purpose
 
@@ -64,7 +64,7 @@ I have a special interest in ancient civilizations, myths and philosophical trad
 
 ## ★ conscious_ai_movement.txt
 
-<img align="left" src="assets/conscious-ai.svg" width="55" hspace="14" alt="" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/conscious-ai.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/conscious-ai-light.svg" /><img align="left" src="assets/conscious-ai.svg" width="55" hspace="14" alt="" /></picture>
 
 I believe AI should not only be efficient, but also responsible, transparent and human-centered.
 
@@ -125,4 +125,4 @@ Recognition from Imetatron (now Joytec) for my performance as a developer and my
 
 ---
 
-<p align="center"><img src="assets/footer-en.svg" width="100%" alt="Thanks for stopping by! Featured projects" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-en.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/footer-en-light.svg" /><img src="assets/footer-en.svg" width="100%" alt="Thanks for stopping by! Featured projects" /></picture></p>

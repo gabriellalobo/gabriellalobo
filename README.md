@@ -4,7 +4,7 @@
 </p>
 
 <div align="center">
-  <img src="assets/welcome.svg" alt="WELCOME! to my little corner of the internet" width="100%" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/welcome.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/welcome-light.svg" /><img src="assets/welcome.svg" alt="WELCOME! to my little corner of the internet" width="520" /></picture>
   <h2>Oie, eu sou a Gabi! ♡</h2>
 
 <table align="center">
@@ -26,7 +26,7 @@ class KarenGabriella:
 
 ## ★ sobre_mim.py
 
-<img align="right" src="assets/cat.gif" width="220" hspace="28" alt="Black cat typing on a laptop" />
+<img align="right" src="assets/cat.gif" width="212" alt="Black cat typing on a laptop" />
 
 Sou desenvolvedora de software com foco em backend, arquitetura de sistemas e inteligência artificial aplicada.
 
@@ -37,9 +37,9 @@ Enxergo o desenvolvimento de software como uma oportunidade de atuar em questõe
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="assets/conscious-ai.svg" width="48" alt="" /><br/><b>Conscious AI</b><br/><sub>Inteligência artificial responsável</sub></td>
-<td width="33%" align="center"><img src="assets/social-impact.svg" width="48" alt="" /><br/><b>Social Impact</b><br/><sub>Tecnologia a serviço das pessoas</sub></td>
-<td width="33%" align="center"><img src="assets/sustainable-tech.svg" width="48" alt="" /><br/><b>Sustainable Tech</b><br/><sub>Inovação com consciência ambiental</sub></td>
+<td width="33%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/conscious-ai.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/conscious-ai-light.svg" /><img src="assets/conscious-ai.svg" width="48" alt="" /></picture><br/><b>Conscious AI</b><br/><sub>Inteligência artificial responsável</sub></td>
+<td width="33%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-impact.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/social-impact-light.svg" /><img src="assets/social-impact.svg" width="48" alt="" /></picture><br/><b>Social Impact</b><br/><sub>Tecnologia a serviço das pessoas</sub></td>
+<td width="33%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sustainable-tech.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sustainable-tech-light.svg" /><img src="assets/sustainable-tech.svg" width="48" alt="" /></picture><br/><b>Sustainable Tech</b><br/><sub>Inovação com consciência ambiental</sub></td>
 </tr>
 </table>
 
@@ -47,7 +47,7 @@ Enxergo o desenvolvimento de software como uma oportunidade de atuar em questõe
 
 Um pouquinho do meu universo além da programação.
 
-<img align="right" src="assets/meu-universo.png" width="250" alt="Colagem de fotos em estilo polaroid: voluntários em frente a uma tenda da Cruz Vermelha, uma mão segurando uma muda de planta numa plantação, voluntários com caixas de doações, eu dentro de um avião de carga da Força Aérea Brasileira e em frente a ele, e um monitor mostrando uma estátua de esfinge em um museu, acima de dois livros." />
+<img align="right" src="assets/meu-universo.png" width="250" alt="Colagem de fotos em estilo polaroid: voluntários em frente a uma tenda da Cruz Vermelha, uma mão segurando uma muda de planta numa plantação, voluntários com caixas de doações, eu dentro de um avião de carga da Força Aérea Brasileira e um monitor mostrando uma estátua de esfinge em um museu, acima de dois livros." />
 
 ### ♡ People & Purpose
 
@@ -64,7 +64,7 @@ Tenho um interesse especial por civilizações antigas, mitos e tradições filo
 
 ## ★ movimento_ia_consciente.txt
 
-<img align="left" src="assets/conscious-ai.svg" width="55" hspace="14" alt="" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/conscious-ai.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/conscious-ai-light.svg" /><img align="left" src="assets/conscious-ai.svg" width="55" hspace="14" alt="" /></picture>
 
 Acredito em uma IA que não seja apenas eficiente, mas também responsável, transparente e centrada nas pessoas.
 
@@ -125,4 +125,4 @@ Reconhecimento da Imetatron (atual Joytec), pelo meu desempenho como desenvolved
 
 ---
 
-<p align="center"><img src="assets/footer-pt.svg" width="100%" alt="Obrigada pela visita! Projetos em destaque" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-pt.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/footer-pt-light.svg" /><img src="assets/footer-pt.svg" width="100%" alt="Obrigada pela visita! Projetos em destaque" /></picture></p>
