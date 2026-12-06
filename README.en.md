@@ -5,7 +5,7 @@
 
 <div align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/welcome.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/welcome-light.svg" /><img src="assets/welcome.svg" alt="WELCOME! to my little corner of the internet" width="520" /></picture>
-  <h2>Hey, I'm Gabi! ♡</h2>
+  <h3>Hey, I'm Gabi! ♡</h3>
 
 <table align="center">
 <tr>
@@ -37,9 +37,9 @@ I see software development as an opportunity to work on issues I genuinely care 
 
 <table>
 <tr>
-<td width="33%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/conscious-ai.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/conscious-ai-light.svg" /><img src="assets/conscious-ai.svg" width="48" alt="" /></picture><br/><b>Conscious AI</b><br/><sub>Responsible artificial intelligence</sub></td>
-<td width="33%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-impact.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/social-impact-light.svg" /><img src="assets/social-impact.svg" width="48" alt="" /></picture><br/><b>Social Impact</b><br/><sub>Technology for people</sub></td>
-<td width="33%" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sustainable-tech.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sustainable-tech-light.svg" /><img src="assets/sustainable-tech.svg" width="48" alt="" /></picture><br/><b>Sustainable Tech</b><br/><sub>Environmentally conscious innovation</sub></td>
+<td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/conscious-ai.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/conscious-ai-light.svg" /><img src="assets/conscious-ai.svg" width="48" alt="" /></picture><br/><b>Conscious AI</b><br/><sub>Responsible artificial intelligence</sub></td>
+<td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-impact.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/social-impact-light.svg" /><img src="assets/social-impact.svg" width="48" alt="" /></picture><br/><b>Social Impact</b><br/><sub>Technology for people</sub></td>
+<td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sustainable-tech.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sustainable-tech-light.svg" /><img src="assets/sustainable-tech.svg" width="48" alt="" /></picture><br/><b>Sustainable Tech</b><br/><sub>Environmentally conscious innovation</sub></td>
 </tr>
 </table>
 
@@ -113,14 +113,14 @@ The **Conscious AI Movement** is the commitment to developing technology with at
 
 ### Tech Stars Embraer 2025
 
-Nominated as most voted in the "Passion for Making a Difference" category.
+Nomination in the “Passion for Making a Difference” category, highlighting my commitment, my collaboration and the way I seek to create impact through technology.
 <br clear="both" />
 
-<img align="right" src="assets/melhores-do-ano-2023.jpg" width="280" hspace="140" alt="Three professionals in Imetatron T-shirts holding their Best of the Year 2023 award cheques" />
+<img align="right" src="assets/melhores-do-ano-2023.jpg" width="280" hspace="40" alt="Three professionals in Imetatron T-shirts holding their Best of the Year 2023 award cheques" />
 
 ### Best of the Year 2023
 
-Recognition from Imetatron (now Joytec) for my performance as a developer and my impact in the technology field.
+Recognition from Imetatron (now Joytec) for my performance as a developer and the relevance of my work in the technology field.
 <br clear="both" />
 
 ---
