@@ -37,9 +37,9 @@ I see software development as an opportunity to work on issues I genuinely care 
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/conscious-ai.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/conscious-ai-light.svg" /><img src="assets/conscious-ai.svg" width="48" alt="" /></picture><br/><b>Conscious AI</b><br/><sub>Responsible artificial intelligence</sub></td>
-<td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-impact.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/social-impact-light.svg" /><img src="assets/social-impact.svg" width="48" alt="" /></picture><br/><b>Social Impact</b><br/><sub>Technology for people</sub></td>
-<td width="33%" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sustainable-tech.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sustainable-tech-light.svg" /><img src="assets/sustainable-tech.svg" width="48" alt="" /></picture><br/><b>Sustainable Tech</b><br/><sub>Environmentally conscious innovation</sub></td>
+<td align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/conscious-ai.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/conscious-ai-light.svg" /><img src="assets/conscious-ai.svg" width="48" alt="" /></picture><br/><b>Conscious AI</b><br/><sub>Responsible artificial intelligence</sub></td>
+<td align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-impact.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/social-impact-light.svg" /><img src="assets/social-impact.svg" width="48" alt="" /></picture><br/><b>Social Impact</b><br/><sub>Technology for people</sub></td>
+<td align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sustainable-tech.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/sustainable-tech-light.svg" /><img src="assets/sustainable-tech.svg" width="48" alt="" /></picture><br/><b>Sustainable Tech</b><br/><sub>Environmentally conscious innovation</sub></td>
 </tr>
 </table>
 
